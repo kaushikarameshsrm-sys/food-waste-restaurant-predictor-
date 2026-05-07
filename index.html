@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Waste Predictor</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            margin: 50px auto;
+            width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            background: green;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+<h2>🍽️ Food Waste Prediction</h2>
+
+<form action="/predict" method="post">
+    <input type="number" name="week" placeholder="Week"><br>
+    <input type="number" name="checkout_price" placeholder="Checkout Price"><br>
+    <input type="number" name="base_price" placeholder="Base Price"><br>
+    <input type="number" name="num_orders" placeholder="Number of Orders"><br><br>
+
+    <button type="submit">Predict</button>
+</form>
+
+<h3>{{ prediction_text }}</h3>
+</div>
+
+</body>
+</html>
